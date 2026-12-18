@@ -34,10 +34,10 @@ The main workshop and lectures will be based at Northwestern in 2027. Structured
 
 | Mon. Day 1  | Tue. Day 2  | Wed. Day 3  | Thu. Day 4  | Fri. Day 5   |
 | :------------ | :------------ | :-------------- | :------------- | :------------ |
-|  Development Environments | Git Mechanics             | Releasing Code          | Software Testing              | Industry Panel Discussion     |
-|  Programming Paradigms    | Debugging                 | Code Documentation      | Anti-Discriminatory Practices   | Project Presentations |
+|  Development Environments | Git Mechanics             | Releasing & Documenting Code          | Software Testing              | Industry Panel Discussion     |
+|  Programming Paradigms    |  Vibe Coding    | Debugging     | Anti-Discriminatory Practices   | Project Presentations |
 |  Git/Github Basics        | Parallel Programming   |  Machine Learning       | Code Profiling   |        |
-|  jax     |  Vibe Coding                         |           |            |     | 
+|  jax     |            |  Code Maintenance  |            |     | 
 
 ### Logistical Details
 A more detailed agenda and in-person logistical details for the workshop will be posted in the future. 
