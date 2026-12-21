@@ -18,7 +18,6 @@ August 16, 2027 - August 20, 2027
 ### Head Teaching Assistants
  
  * Rae Holcomb
- * Kruthi Krishna
  * Sheila Sagear
    
 ### Teaching Assistants
